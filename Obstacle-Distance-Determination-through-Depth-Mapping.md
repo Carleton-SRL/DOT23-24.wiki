@@ -236,4 +236,4 @@
 - Visualizations 
    - If enabled, the script may display intermediate results such as disparity maps and depth maps for visualization purposes.
 
-**[Click here to go BACK](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-Computer-Vision)**
+**[Click here to go BACK](https://github.com/Carleton-SRL/DOT23-24/wiki/Getting-Started-with-Computer-Vision)**
