@@ -119,33 +119,33 @@
 
 **Inputs**
 - _size_of_chessboard_squares_mm_
-   - Similar to the previous [CalibrationProcedure.py](https://github.com/Carleton-SRCL/SPOT/wiki/Single-Camera-Calibration), the same calibration is required, but this time for a stereo camera.
+   - Similar to the previous [CalibrationProcedure.py](https://github.com/Carleton-SRL/DOT23-24/wiki/Single-Camera-Calibration), the same calibration is required, but this time for a stereo camera.
    - This variable represents the width in mm of a single square on the checker board.
 
 <p align="center">
-   <img src="https://github.com/Carleton-SRCL/SPOT/assets/150611284/3e965dcf-cfd2-432c-9347-1dc56eb0396e" width="300">
+   <img src="https://github.com/Carleton-SRL/DOT23-24/assets/150611284/3e965dcf-cfd2-432c-9347-1dc56eb0396e" width="300">
 </p>
 <p align="center">
    Figure 5: Chessboard image used in stereo calibration.
 </p>
 
 - _chessboardsize_
-  - This represents the size of the chessboard to determine number of squares on the printout, same as [CalibrationProcedure.py](https://github.com/Carleton-SRCL/SPOT/wiki/Single-Camera-Calibration).
+  - This represents the size of the chessboard to determine number of squares on the printout, same as [CalibrationProcedure.py](https://github.com/Carleton-SRL/DOT23-24/wiki/Single-Camera-Calibration).
 
 **Outputs**
 - _stereoMap.xml_
    - This XML file is a plain text file used to store the camera matrix calibration file for both the left and right feed.
 
 - _L_calibration_matrix_
-   - This is the stereo camera left input calibration matrix used in [stereovision.py](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera,-Single-ArUco-Marker-Pose-Detection).
+   - This is the stereo camera left input calibration matrix used in [stereovision.py](https://github.com/Carleton-SRL/DOT23-24/wiki/ZED-Camera,-Single-ArUco-Marker-Pose-Detection).
 
 - _L_distortion_coefficients_
-   - This is the stereo camera left input lens distortion matrix used in [stereovision.py](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera,-Single-ArUco-Marker-Pose-Detection).
+   - This is the stereo camera left input lens distortion matrix used in [stereovision.py](https://github.com/Carleton-SRL/DOT23-24/wiki/ZED-Camera,-Single-ArUco-Marker-Pose-Detection).
 
 - _R_calibration_matrix_
-   - This is the stereo camera right input calibration matrix used in [stereovision.py](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera,-Single-ArUco-Marker-Pose-Detection)
+   - This is the stereo camera right input calibration matrix used in [stereovision.py](https://github.com/Carleton-SRL/DOT23-24/wiki/ZED-Camera,-Single-ArUco-Marker-Pose-Detection)
 
 - _R_distortion_coefficients_
-   - This is the stereo camera right input lens distortion matrix used in [stereovision.py](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera,-Single-ArUco-Marker-Pose-Detection).
+   - This is the stereo camera right input lens distortion matrix used in [stereovision.py](https://github.com/Carleton-SRL/DOT23-24/wiki/ZED-Camera,-Single-ArUco-Marker-Pose-Detection).
 
 **[Click here to go BACK](https://github.com/Carleton-SRL/DOT23-24/wiki/Getting-Started-with-Computer-Vision)**
