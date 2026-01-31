@@ -2,5 +2,6 @@ Welcome to the DOT23-24 wiki! You are currently on the 'Home' page, which is the
 
 -----
 
+[Getting Started with Computer Vision](https://github.com/Carleton-SRL/DOT23-24/wiki/Getting-Started-with-Computer-Vision)
 
 
