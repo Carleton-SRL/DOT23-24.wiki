@@ -221,4 +221,4 @@
    - If Boolean Flags set to save images, the code saves intermediate and final images to the specified output directory.
 
 
-**[Click here to go BACK](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-Computer-Vision)**
+**[Click here to go BACK](https://github.com/Carleton-SRL/DOT23-24/wiki/Getting-Started-with-Computer-Vision)**
